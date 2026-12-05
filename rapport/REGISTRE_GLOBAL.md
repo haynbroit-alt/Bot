@@ -46,3 +46,8 @@ Survivants (univers crypto actuel), un seul cycle de marché, puissance statisti
 - Ancrage plus haut 365 j : IC brut hors-éch. +0,065 (t 3,26) mais IC découverte seulement +0,007 ; résiduel (sans momentum ni volatilité) découverte +0,015 / hors-éch. +0,036 (t 2,74) ; achat net des 20 % plus proches : +0,41 %/sem hors-éch. (t 1,38, p 0,083) mais −0,17 %/sem en découverte -> INSTABLE : PISTE FRAGILISÉE.
 - Nombres ronds : toujours nuls (p 0,70 et 0,56).
 - Comportement HB/M/K : 84 pools avec transactions (cible 100 avec résultats à 60 min) : tout INCONNU.
+
+### Retests complémentaires sans survivants (même soir)
+- Croisement des sciences S1-S5 : toujours 0/15. S6 (contagion) reste du regroupement de volatilité. S7 (MAX) : IC brut −0,086 (t −7,35) mais résiduel après volatilité +0,027 et achat net du panier « petit MAX » = +0,10 %/sem (t 0,42), −0,28 %/sem en découverte -> ÉCARTÉE, confirmé.
+- Régimes (avant-glissant, 12 variantes) : méta bat la meilleure unique 65 % des années, 0/12 significatives ; la règle simple « momentum si tendance haussière » (+48 %/an) fait mieux que le méta (+44 %) -> ÉCARTÉE, confirmé. (Rendements annualisés arithmétiques : gonflés par la volatilité, à ne pas lire comme gain réel.)
+- `min30` : hold-out 10 M$/jour : excès net +32 %/an, IC95 [+2,9 % ; +62,0 %], coût x4 : +21,7 % ; univers 1 M$ : +19,6 % [+0,9 % ; +38,7 %] ; avec entrée décalée d'un jour : +16,4 % [-4,9 % ; +37,5 %] (non significatif). Années négatives : 2020 (−91 %) et 2022 (−29 %). Piste RENFORCÉE légèrement (survit aux délistés) mais encore non significative au seuil global (270 essais) : décidée par le test en avant (26 semaines).
