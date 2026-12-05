@@ -31,3 +31,13 @@ sh outils/verifier.sh /chemin/du/robot   # par qui a le code ; ne touche à rien
 
 ## Piste testée : test séquentiel « à tout moment valide » (`temoin/sequentiel.py`)
 Mesuré (400 mondes, 160 paires, `outils/compare_sequentiel.py`) : faux verdicts 1,0 %, détection 84 % (13,1 % vs 1,8 %) contre 86 % pour le juge actuel. **Pas meilleur**, mais permet de regarder après chaque paire. Il ignore les chocs communs d'une même journée : le juge par jour reste la référence. Utilisable comme alarme précoce seulement.
+
+## La soufflerie (`lab/`) — faux marché où la vérité est connue
+Modèle (hypothèses, PAS la réalité) : prix martingale à agitation 12 %/h, rugs 3 %/jour, pompes 10 %/jour, frais 3 %. Le test `tests/test_lab.py` vérifie que le marché sans avantage a bien un prix final moyen de 1.
+
+Résultats mesurés (05/12/2026) :
+1. **Sans avantage, tout bot perd les frais** : espérance −2,7 % à −3,1 % par trade, IC95 qui exclut 0 (`python3 lab/exp_sentinelle.py`).
+2. **La sentinelle B2 (30 s au lieu de 15 min) n'améliore rien dans ce modèle** : écart −0,3 % à +0,2 %, dans le bruit. Le rapport disait que le gain était « dans les chutes brutales » : un rug instantané ne s'évite pas à 30 s. La sentinelle ne vaudrait que si les effondrements réels sont *graduels* (à mesurer sur le journal du vrai robot). Elle reste utile pour réessayer une vente ratée, ce qui n'est pas modélisé ici.
+3. **Le Témoin est lent à voir un avantage** (`python3 lab/exp_temoin.py`, 40 mondes, 160 paires) : avantage 0 → DÉMONTRÉ 0 %, RÉFUTÉ 5 % (faux verdict, conforme au risque visé) ; +5 %/jour → 7,5 % ; +10 %/jour → 10 % ; +20 %/jour → 37,5 %. **Conséquence : valider un avantage réaliste demande bien plus de 160 paires (probablement des centaines de jours de papier).** « NON DÉMONTRÉ » sera le verdict normal pendant longtemps.
+
+Une erreur de ma part, corrigée avant publication : mes pompes non compensées plantaient un avantage de +6 %/jour sans que je le veuille (espérance +2,7 % au lieu de −3 %). C'est pour cela que le test de martingale existe.
