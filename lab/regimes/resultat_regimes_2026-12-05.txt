@@ -1,0 +1,20 @@
+jours valides 3347 (découverte 2008, hors-échantillon 1339) ; empreinte données bfeec5e423c4c850 ; actifs 121
+
+RÉGIME / STRATÉGIE : rendement net moyen par jour en %  [découverte | hors-échantillon]   (jours)
+baisse/calme  ( 468| 476) TOUJO -0.295|-0.285  TENDA -0.012|-0.012  MOMEN -0.202|-0.314  REBON -0.620|-0.441  CASH +0.000|+0.000
+baisse/agité  ( 510| 278) TOUJO +0.130|+0.244  TENDA -0.011|-0.014  MOMEN +0.076|+0.210  REBON -0.016|+0.128  CASH +0.000|+0.000
+hausse/calme  ( 646| 438) TOUJO +0.420|+0.159  TENDA +0.411|+0.146  MOMEN +0.707|+0.300  REBON -0.050|-0.163  CASH +0.000|+0.000
+hausse/agité  ( 384| 147) TOUJO +0.847|+0.058  TENDA +0.832|+0.035  MOMEN +1.118|+0.181  REBON +0.335|-0.253  CASH +0.000|+0.000
+
+Choix fait en découverte : baisse/calme→CASH, baisse/agité→TOUJOURS, hausse/calme→MOMENTUM, hausse/agité→MOMENTUM
+
+HORS-ÉCHANTILLON (jours jamais vus) :
+  MÉTA (choix par régime)          rendement annualisé   +61.6 %  Sharpe +0.92  pire chute  -66.4 %
+  MEILLEURE UNIQUE (MOMENTUM)      rendement annualisé   +18.3 %  Sharpe +0.24  pire chute  -87.3 %
+  TOUJOURS (indice)                rendement annualisé    +2.9 %  Sharpe +0.04  pire chute  -87.2 %
+  CASH                             rendement annualisé    +0.0 %  Sharpe +nan  pire chute    0.0 %
+  TENDANCE seule (règle simple)    rendement annualisé   +16.1 %  Sharpe +0.34  pire chute  -75.9 %
+  jours « ne rien faire » (CASH) dans le méta : 36 %
+
+TEST D'EN-TÊTE : le méta bat-il la meilleure unique ? différence +43.4 %/an, p (décalage circulaire des régimes) = 0.024
+VERDICT : PASSE le test unique (reste à confirmer en avant, 1 seul cycle)

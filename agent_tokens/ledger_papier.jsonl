@@ -30,3 +30,11 @@
 {"type": "cloture", "pool": "2ECzj1oBhHnPkmao2KzVyM98fRs6dQ6dwW9N9DvQxPRW", "ts": 1796496222.6918433, "valeur": 18.684035, "net": -0.08079824999999996, "raison": "sortie 60 min", "age_min": 60.0083762605985}
 {"type": "cloture", "pool": "5TVfsbAu8Rr4tiQEHMXgnssQqt1DwTqZCLj9xCKbGcx4", "ts": 1796496224.0894897, "net": -1.0, "raison": "jetons pi\u00e9g\u00e9s (pas de route de revente \u00e0 60 min)"}
 {"type": "cloture", "pool": "2XFHjSHpufipvCHeGimsCvSK1ZiMCbHf5N4kcmoV5T6n", "ts": 1796496225.4110444, "valeur": 18.873481, "net": -0.07132594999999997, "raison": "sortie 60 min", "age_min": 60.01123095750809}
+{"type": "cloture", "pool": "2AGGPiP498RPtVyfW1Yc462TY9gmXsCXpPkPbQ9CKohn", "ts": 1796496548.8349123, "valeur": 18.704749, "net": -0.0797625500000001, "raison": "sortie 60 min", "age_min": 62.63502663373947}
+{"type": "cloture", "pool": "7RhZrCyKRJgwwigHs1g3AcwDhTWjyffa64bDTphJmqnX", "ts": 1796496550.3621018, "valeur": 17.501225, "net": -0.13993875, "raison": "sortie 60 min", "age_min": 62.63561077912649}
+{"type": "cloture", "pool": "Hc4EsgaPDB8Q1pR4PndYY2BBCGrjz1B6cGKzBBmKfUvR", "ts": 1796496551.7027838, "valeur": 18.701099, "net": -0.07994505000000007, "raison": "sortie 60 min", "age_min": 62.63929073413213}
+{"type": "cloture", "pool": "EvSr5Tv9sDVys5Tq6TXsigC7ANyWML92rvLCYDDwHuWa", "ts": 1796496553.008689, "valeur": 16.038066, "net": -0.21309670000000003, "raison": "sortie 60 min", "age_min": 62.6398463288943}
+{"type": "cloture", "pool": "4iYQSoFS7vo5UmwNk2uW7cMumWmXcMzgoBcUprLYRXYh", "ts": 1796496554.3564975, "valeur": 17.943868, "net": -0.1178066000000001, "raison": "sortie 60 min", "age_min": 62.63979742924372}
+{"type": "cloture", "pool": "2ZVyRiUkx2VCsV9WQkLGjoEriub1reuYhhhCrUqEqGnQ", "ts": 1796496709.606787, "valeur": 18.728865, "net": -0.07855675000000006, "raison": "sortie 60 min", "age_min": 62.348994036515556}
+{"type": "cloture", "pool": "5wGhFpWJL2ejtyFvx7ik8vkBD5VGWoPBMAGweQTd32bv", "ts": 1796496710.9198282, "valeur": 18.722657, "net": -0.07886715, "raison": "sortie 60 min", "age_min": 62.3485842982928}
+{"type": "cloture", "pool": "6fSH7TwRvUQQjN1LcQ6rB4wM1o4R4fPWP1j41ZL4mcp8", "ts": 1796496712.2318065, "valeur": 18.648931, "net": -0.08255345000000003, "raison": "sortie 60 min", "age_min": 62.32627874612808}
