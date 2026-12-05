@@ -60,3 +60,22 @@ Lecture (PROUVÉ sur cet échantillon, pas plus) :
 - L'espérance sans signal est indistinguable de zéro avec 50 pools (IC ±8 %). Ce n'est **pas** la preuve qu'il n'y a pas de frais : mes prix sont des clôtures sans impact de marché, donc optimiste.
 
 Limites : 50 pools choisis après coup (biais de survie), une seule journée, clôtures 1 min (minutes sans échange remplies par le dernier prix), pas de glissement ni d'impact de prix sur les sorties, entrées chevauchantes (IC corrigé par pool).
+
+## Au-delà des mèmecoins : Solana entière (05/12/2026)
+**1. Coût réel d'un aller-retour, mesuré par devis Jupiter** (36 jetons, `lab/reel/cout_aller_retour.py`, données `lab/reel/cout_2026-12-05.json`; devis indicatifs, rien d'exécuté, hors frais réseau fixes) :
+
+| Liquidité du pool | n | Coût aller-retour médian (15 $) |
+|---|---|---|
+| < 25 k$ | 3 | 4,4 % |
+| 25–100 k$ | 9 | 2,1 % |
+| 100–500 k$ | 10 | 0,8 % |
+| > 500 k$ | 14 | 0,2 % |
+
+Le « 3 % de frais » du dossier n'est vrai que pour les pools minces. Un filtre de liquidité est un levier de coût mesuré (HYPOTHÈSE à confirmer en exécutant de vrais petits échanges : décision humaine, dépense).
+
+**2. Rendement sans trader** (`lab/solana/rendements.py`, DefiLlama) : staking SOL ≈ 4,9 %/an (JitoSOL, 554 M$ de TVL) ; prêt de stablecoins 4,4 % (Jupiter Lend USDC) à 7,6 % (Kamino PYUSD). Référence à battre. Rendement annoncé ≠ garanti (risque de contrat, de dépeg).
+
+**3. Momentum de séries temporelles** (`lab/solana/tsmom_sol.py`, `tsmom_robustesse.py`, prix journaliers Binance publics ; hypothèse H4 fixée avant lecture : « long si les 30 derniers jours > 0, sinon cash, bat garder ») :
+- SOL, 2 308 jours : Sharpe **+1,13** contre +0,40 ; différence +0,73, IC95 par blocs [+0,15 ; +1,30]. BTC : +0,48 [−0,08 ; +0,95] ; ETH : +0,53 [+0,03 ; +1,00].
+- Attaques : tient dans les deux moitiés (1,38 / 0,82 contre 0,47 / 0,33) ; fenêtres 10 à 90 j toutes meilleures que garder ; coût 1 % par échange → Sharpe 0,83 (25 échanges/an) ; baisse maximale −0,88 contre −3,29 (log) : le gain vient surtout d'éviter les krachs.
+- **Réserves** : (a) SOL est un survivant choisi après coup : le rendement absolu est gonflé, seule la comparaison relative est crédible ; (b) j'ai d'abord testé sur 183 jours (GeckoTerminal) → non concluant, puis changé de source pour Binance : changement après résultat, signalé ; (c) un seul régime de marché ; (d) le passé ne garantit rien. Statut : **HYPOTHÈSE soutenue, pas prouvée**. Prochain test : hors échantillon, en papier, sur le Témoin.
