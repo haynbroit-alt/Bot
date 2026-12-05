@@ -1,0 +1,11 @@
+50 séries utilisables sur 50 ; horizon 480 min
+entrées simulées : 1637 | x2 atteint (clôtures) : 5.1 % | stop touché (contrôle 1 min) : 5.6 %
+parmi les stops : chute de x0,8 à x0,6 en moins de 15 min : 55 %
+contrôle  1 min : sortie moyenne quand stop touché = x0.377
+contrôle  5 min : sortie moyenne quand stop touché = x0.369
+contrôle 15 min : sortie moyenne quand stop touché = x0.353
+espérance nette contrôle  1 min : -0.0112  IC95 (par pool) [-0.0843, +0.0702]
+espérance nette contrôle  5 min : -0.0108  IC95 (par pool) [-0.0834, +0.0716]
+espérance nette contrôle 15 min : -0.0047  IC95 (par pool) [-0.0801, +0.0815]
+gain de la surveillance 1 min vs  5 min : -0.0003  IC95 [-0.0052, +0.0075]
+gain de la surveillance 1 min vs 15 min : -0.0064  IC95 [-0.0152, +0.0002]

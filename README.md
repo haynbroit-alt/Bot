@@ -41,3 +41,22 @@ Résultats mesurés (05/12/2026) :
 3. **Le Témoin est lent à voir un avantage** (`python3 lab/exp_temoin.py`, 40 mondes, 160 paires) : avantage 0 → DÉMONTRÉ 0 %, RÉFUTÉ 5 % (faux verdict, conforme au risque visé) ; +5 %/jour → 7,5 % ; +10 %/jour → 10 % ; +20 %/jour → 37,5 %. **Conséquence : valider un avantage réaliste demande bien plus de 160 paires (probablement des centaines de jours de papier).** « NON DÉMONTRÉ » sera le verdict normal pendant longtemps.
 
 Une erreur de ma part, corrigée avant publication : mes pompes non compensées plantaient un avantage de +6 %/jour sans que je le veuille (espérance +2,7 % au lieu de −3 %). C'est pour cela que le test de martingale existe.
+
+## Premier test sur de VRAIS prix (`lab/reel/`, 05/12/2026)
+Données publiques GeckoTerminal : 50 pools Solana (tendance + nouveaux), bougies 1 min, ~16 h chacune. Entrées simulées toutes les 30 min **sans aucun signal**, règles du rapport (stop x0,6 ; 50 % à x2 ; sortie à 8 h ; frais 3 %). Sortie complète : `lab/reel/resultat_2026-12-05.txt` ; refaire : `python3 lab/reel/analyse.py lab/reel/donnees_2026-12-05.json 480`.
+
+| Mesure (1 637 entrées, IC95 par pool) | Résultat |
+|---|---|
+| x2 atteint en 8 h | 5,1 % |
+| Stop touché | 5,6 % |
+| Sortie moyenne quand le stop est touché | **x0,377**, pas x0,6 (contrôle 1 min) ; x0,353 à 15 min |
+| Stops précédés d'une chute x0,8 → x0,6 en moins de 15 min | 55 % |
+| Espérance nette, contrôle 1 min | −1,1 % [−8,4 % ; +7,0 %] |
+| Gain de surveiller à 1 min plutôt que 15 min | −0,6 % [−1,5 % ; +0,0 %] |
+
+Lecture (PROUVÉ sur cet échantillon, pas plus) :
+- **Le stop à x0,6 ne protège pas** : quand il se déclenche, on sort en moyenne à x0,38 (gaps). La perte réelle d'un stop est d'environ −62 %, pas −40 %.
+- **La sentinelle B2 ne montre aucun gain** (estimation légèrement négative, borne haute ≈ 0), comme dans la soufflerie : plus de la moitié des chutes sont trop rapides pour être évitées à 15 min comme à 1 min.
+- L'espérance sans signal est indistinguable de zéro avec 50 pools (IC ±8 %). Ce n'est **pas** la preuve qu'il n'y a pas de frais : mes prix sont des clôtures sans impact de marché, donc optimiste.
+
+Limites : 50 pools choisis après coup (biais de survie), une seule journée, clôtures 1 min (minutes sans échange remplies par le dernier prix), pas de glissement ni d'impact de prix sur les sorties, entrées chevauchantes (IC corrigé par pool).
