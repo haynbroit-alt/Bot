@@ -14,4 +14,13 @@ class T(unittest.TestCase):
         self.assertTrue(resume([0.5, 0.6, 0.55, 0.52] * 10)["gagne"])
     def test_juge_refuse_donnee_invalide(self):
         with self.assertRaises(ValueError): juge([("j", float("nan"), 0.0)])
+
+
+class S(unittest.TestCase):
+    def test_sequentiel_refuse_hors_borne(self):
+        from temoin.sequentiel import e_valeur
+        with self.assertRaises(ValueError): e_valeur([5.0], c=1.3)
+    def test_sequentiel_detecte_gros_ecart(self):
+        from temoin.sequentiel import verdict
+        self.assertEqual(verdict([0.5, 0.6, 0.4, 0.55] * 30, c=1.3), "DÉMONTRÉ")
 if __name__ == "__main__": unittest.main()

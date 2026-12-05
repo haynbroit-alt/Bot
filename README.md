@@ -28,3 +28,6 @@ sh outils/verifier.sh /chemin/du/robot   # par qui a le code ; ne touche à rien
 - **Non prouvé** : que le score du robot vaille quelque chose ; que le code du robot ait les défauts listés (le code n'a pas été vu, seulement des extraits).
 - **Limite du Témoin** : à 160 paires il ne voit pas un petit avantage (23,5 % de détection pour 13,1 % contre 6,4 %). « NON DÉMONTRÉ » ≠ « nul ».
 - Ce n'est pas un conseil financier. Aucune clé, aucun ordre, aucun réseau dans ce dépôt.
+
+## Piste testée : test séquentiel « à tout moment valide » (`temoin/sequentiel.py`)
+Mesuré (400 mondes, 160 paires, `outils/compare_sequentiel.py`) : faux verdicts 1,0 %, détection 84 % (13,1 % vs 1,8 %) contre 86 % pour le juge actuel. **Pas meilleur**, mais permet de regarder après chaque paire. Il ignore les chocs communs d'une même journée : le juge par jour reste la référence. Utilisable comme alarme précoce seulement.
