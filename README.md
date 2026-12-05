@@ -98,3 +98,22 @@ Attaques (`lab/tournoi_attaque.py`) : la cassure 20 j garde Sharpe 1,44 à coût
 **Lecture honnête** : les règles de tendance ne créent pas plus de rendement total que garder (log total ≈ 6,7–6,9 contre 7,2) ; elles **réduisent les chutes** (−0,49 contre −1,52) donc améliorent le rapport rendement/risque. Seconde moitié de période nettement plus faible pour toutes. **Réserves** : actifs survivants (garder est gonflé), un seul grand cycle, coût fixe supposé, pas d'exécution réelle. Statut : **HYPOTHÈSE soutenue** (tendance = gestion du risque), pas une preuve de gain.
 
 **Test horaire sur mèmecoins** (46 pools, 1 476 points) : le momentum de rang est **négatif** (IC −0,068 ; p≈0,005) : les gagnants des heures précédentes ont tendance à redescendre à 24 h ; rebond après +50 % : non significatif (28 événements) ; volume : non significatif. Faible puissance, pools survivants : **HYPOTHÈSE**.
+
+## Laboratoire financier autonome (`lab/labo/`, résultats datés 2026-12-05)
+
+Spot, long seulement, **aucun levier, aucun emprunt, aucun argent réel**. 142 paires Binance (≥ 120 j d'historique, ≥ 1 M$/jour), 3 398 jours, empreinte des données `bfeec5e423c4c850`. 33 signaux (élan, retournement, volatilité, asymétrie, effet loterie MAX, volume, **flux acheteur/vendeur « taker »**, taille moyenne des ordres, illiquidité, bêta, risque propre, autocorrélation, position dans la bougie, divergence prix/volume + produits de rangs) × 3 horizons + 84 combinaisons par paires = **183 essais comptés**. Découverte sur 60 % des jours, **holdout 40 % non lu avant gel** de la liste de candidats ; correction Benjamini-Hochberg 10 % puis Bonferroni sur les candidats ; entrée à l'ouverture suivante ; coût 0,25 % par unité échangée (×4 en stress).
+
+**Témoins du laboratoire (il se juge lui-même d'abord)** :
+- *Bruit* (mêmes signaux affectés à d'autres actifs, 20 répétitions) : 0,85 candidat en découverte et **0,1 confirmé** au holdout en moyenne → le pipeline ne fabrique pas de découvertes.
+- *Signal planté* (IC 0,04) : détecté (p ≈ 0 en découverte, 0,000–0,044 au holdout) ; à IC 0,02 la puissance est marginale → un effet plus faible que ça est invisible ici.
+
+**Contamination trouvée en cherchant à détruire le résultat** : l'univers contenait 20 actions/ETF tokenisés (SPYB, QQQB, GOOGLB…, listés en 2026) et 1 jeton arrimé (UUSDT), tous à faible volatilité et présents seulement dans le holdout. Règle d'exclusion objective ajoutée, tout relancé : résultats quasi inchangés (v1 conservée dans `resultat_v1_contamine_2026-12-05.json`).
+
+**Ce qui est réel (PROUVÉ sur ces données, confirmé hors échantillon)** : 102 des 148 candidats sont confirmés, mais ce sont surtout des variantes de deux régularités : (1) **faible volatilité / faible amplitude / faible « MAX » → meilleur rang de rendement futur** (IC −0,06 à −0,10, stable en découverte et holdout) ; (2) **retournement à court terme** (IC −0,03 à −0,04).
+**Ce qui n'est pas exploitable** : ces effets portent sur le *rang* (la médiane), pas sur la moyenne. En long seulement, le tiers « faible volatilité » ne fait pas mieux que le panier (excès brut ≈ 0 à +9 %/an, net ≈ −5 à +4 %/an, IC95 contient 0). Le retournement est mangé par les coûts (rotation quotidienne : −50 à −120 %/an net). **Aucun des 102 n'a un IC95 d'excès net strictement > 0.**
+
+**Piste la plus forte (HYPOTHÈSE, non prouvée)** : `min30` (pire jour sur 30 j le moins mauvais), h = 7 j : excès net **+21 %/an** [−7 % ; +47 %], coût ×4 : +8 % ; univers ≥ 10 M$/jour : +29 % [+1 % ; +56 %] (mais 3 variantes regardées, donc non significatif après correction) ; entrée décalée d'un jour : +23 %. Par année (information) : +113 % (2020), +18, −9, −12, +17, +23, +14 % : **négatif en 2022 et 2023**. Un seul grand cycle, un seul holdout.
+
+**Test en avant, gelé** : `lab/labo/papier.py` pré-enregistre la règle H6 (aucun argent) dans `registre_papier.jsonl` ; verdict seulement sur des jours *postérieurs* au 2026-12-05 : H6 confirmée si l'excès net cumulé sur ≥ 26 périodes de 7 jours a un IC95 > 0, sinon réfutée.
+
+Limites : paires survivantes (cotées aujourd'hui), un seul grand cycle, pas de vraie exécution, données journalières seulement. Cimetière : faible volatilité long seul (excès ≈ 0), retournement quotidien (coûts), taille d'ordre/illiquidité (≈ 0).
