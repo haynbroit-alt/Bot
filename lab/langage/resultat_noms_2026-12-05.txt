@@ -1,0 +1,9 @@
+  for k, rx in FAM.items(): X[k] = low.str.contains(rx, regex=True)
+
+EXPLORATOIRE (créés avant le gel) — survie à 60 min : n=26, moyenne +0.654
+
+EXPLORATOIRE (créés avant le gel) — rendement 10->60 (négociables) : n=18, moyenne -0.159
+
+CONFIRMATOIRE (créés après le gel) — survie à 60 min : n=0, moyenne +nan
+
+CONFIRMATOIRE (créés après le gel) — rendement 10->60 (négociables) : n=0, moyenne +nan
