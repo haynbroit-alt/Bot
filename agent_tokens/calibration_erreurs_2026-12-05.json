@@ -1,0 +1,315 @@
+[
+ {
+  "nom": "MONERO / SOL",
+  "liq": 326443.1226,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.9999373
+ },
+ {
+  "nom": "QTC / SOL",
+  "liq": 9356.3865,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.061059050000000115
+ },
+ {
+  "nom": "$CAT / SOL",
+  "liq": 5246.4751,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "ACR / SOL",
+  "liq": 86632.9227,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.9999999
+ },
+ {
+  "nom": "DIGGER / SOL",
+  "liq": 5504.5426,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "PODE / SOL",
+  "liq": 15622.0846,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "MONERO / SOL",
+  "liq": 1633448366.4245,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.00038240000000000496
+ },
+ {
+  "nom": "X Money / SOL",
+  "liq": 96718.8093,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.9999999
+ },
+ {
+  "nom": "QRX / SOL",
+  "liq": 317776.0902,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.99993735
+ },
+ {
+  "nom": "Blep / SOL",
+  "liq": 9814.2839,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.028585750000000076
+ },
+ {
+  "nom": "BOTTOM / SOL",
+  "liq": 10497.0405,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.9998216
+ },
+ {
+  "nom": "$NSC / USDC",
+  "liq": 5007.2639,
+  "etat": "pas_de_route_achat",
+  "err": "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "nom": "Buddy / SOL",
+  "liq": 47335.51655,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.98696335
+ },
+ {
+  "nom": "Dog Think / SOL",
+  "liq": 5098.0748,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "CEX / SOL",
+  "liq": 24736.8358,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "BOTTOM / SOL",
+  "liq": 13973.0461,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "QXM / SOL",
+  "liq": 10403.539,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.99980255
+ },
+ {
+  "nom": "pode / SOL",
+  "liq": 12380.6654,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.99992765
+ },
+ {
+  "nom": "MEG / SOL",
+  "liq": 6187.7576,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "JENSEN / SOL",
+  "liq": 27340.794,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.00921005000000008
+ },
+ {
+  "nom": "P=3N15 / SOL",
+  "liq": 10008.5265,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.0604908999999999
+ },
+ {
+  "nom": "Blep / SOL",
+  "liq": 28768.7801,
+  "etat": "pas_de_route_achat",
+  "err": "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "nom": "SOLQueen / SOL",
+  "liq": 31791.1012,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "Qwdrgn / SOL",
+  "liq": 76264.2331,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.9999832
+ },
+ {
+  "nom": "$$$ / SOL",
+  "liq": 5751.482,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "PANIC / SOL",
+  "liq": 38419.1026,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.9942209
+ },
+ {
+  "nom": "QRL / SOL",
+  "liq": 23085.142,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.9998038
+ },
+ {
+  "nom": "EVIL / SOL",
+  "liq": 13573.8447,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "QRL / SOL",
+  "liq": 24941.0529,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "Jimmy / SOL",
+  "liq": 35696.2607,
+  "etat": "pas_de_route_achat",
+  "err": "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "nom": "BOTTOM / WBTC",
+  "liq": 7215.7436,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.03682999999999992
+ },
+ {
+  "nom": "PODE / SOL",
+  "liq": 12416.5043,
+  "etat": "non_revendable",
+  "erreurs": [
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+   "HTTP 400 {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+  ]
+ },
+ {
+  "nom": "SATC / SOL",
+  "liq": 14361.9623,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.99983835
+ },
+ {
+  "nom": "Trev / SOL",
+  "liq": 21957.5997,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.98889645
+ },
+ {
+  "nom": "pode / SOL",
+  "liq": 21871.3087,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.98897835
+ },
+ {
+  "nom": "STABLES / USDC",
+  "liq": 7176.0702,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.03217564999999989
+ },
+ {
+  "nom": "Chipcact / SOL",
+  "liq": 79421.3853,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.9999856
+ },
+ {
+  "nom": "pode / PUMP",
+  "liq": 20905.9823,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.029632299999999945
+ },
+ {
+  "nom": "GENO / SOL",
+  "liq": 14005.7028,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.9998404
+ },
+ {
+  "nom": "QROK / SOL",
+  "liq": 89315.0088,
+  "etat": "revendable",
+  "premier_echec": null,
+  "aller_retour": 0.96603225
+ }
+]
