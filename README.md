@@ -79,3 +79,22 @@ Le « 3 % de frais » du dossier n'est vrai que pour les pools minces. Un filtre
 - SOL, 2 308 jours : Sharpe **+1,13** contre +0,40 ; différence +0,73, IC95 par blocs [+0,15 ; +1,30]. BTC : +0,48 [−0,08 ; +0,95] ; ETH : +0,53 [+0,03 ; +1,00].
 - Attaques : tient dans les deux moitiés (1,38 / 0,82 contre 0,47 / 0,33) ; fenêtres 10 à 90 j toutes meilleures que garder ; coût 1 % par échange → Sharpe 0,83 (25 échanges/an) ; baisse maximale −0,88 contre −3,29 (log) : le gain vient surtout d'éviter les krachs.
 - **Réserves** : (a) SOL est un survivant choisi après coup : le rendement absolu est gonflé, seule la comparaison relative est crédible ; (b) j'ai d'abord testé sur 183 jours (GeckoTerminal) → non concluant, puis changé de source pour Binance : changement après résultat, signalé ; (c) un seul régime de marché ; (d) le passé ne garantit rien. Statut : **HYPOTHÈSE soutenue, pas prouvée**. Prochain test : hors échantillon, en papier, sur le Témoin.
+
+## Tournoi de 14 méthodes (`lab/tournoi.py`, résultats datés `lab/resultat_tournoi_2026-12-05.txt`)
+
+Pour sortir de « toujours la même expérience » : 14 manières différentes de gagner, mêmes prix réels (Binance public, 17 actifs dont SOL, JUP, JTO, PYTH, RAY et mèmecoins survivants), même coût (0,20 % par rotation), mêmes règles écrites avant lecture, test contre le hasard (décalage circulaire, 2 000 tirages), seuil Bonferroni 0,05/14 = 0,0036.
+
+| Famille | Résultat (univers « tous », Sharpe) |
+|---|---|
+| Suivre la tendance (cassure 20 j, tendance 30 j, croisement MM) | **+1,70 / +1,41 / +1,39**, p = 0,0005 ; garder = +0,92 |
+| Suivre une pompe +15 % (3 j) | +1,04, p = 0,001 (mais deuxième moitié ≈ 0,08) |
+| Acheter les creux (−10 %, −2σ, RSI2, flop-3) | 0,69 / 0,07 / −0,29 / 0,17 : rien de robuste |
+| Top-3 momentum 14 j, 3 moins volatils, compression→cassure | 0,89 / 0,64 / 0,86 : non significatifs après correction |
+| Week-end seulement | 0,31, p = 0,48 : rien |
+| **Contrôle** : entrées au hasard | 0,34, p = 0,29 : non significatif (le test se comporte comme prévu) |
+
+Attaques (`lab/tournoi_attaque.py`) : la cassure 20 j garde Sharpe 1,44 à coût ×5 et 1,11 à ×10, avec une baisse maximale 2 à 3 fois plus faible que garder ; la tendance 30 j (18 échanges/an) s'effondre à 0,51 à coût ×10. Sur les mèmecoins survivants seuls : cassure +0,98 (p = 0,019, non significatif après correction) ; sur l'écosystème Solana : +0,89 (p = 0,051).
+
+**Lecture honnête** : les règles de tendance ne créent pas plus de rendement total que garder (log total ≈ 6,7–6,9 contre 7,2) ; elles **réduisent les chutes** (−0,49 contre −1,52) donc améliorent le rapport rendement/risque. Seconde moitié de période nettement plus faible pour toutes. **Réserves** : actifs survivants (garder est gonflé), un seul grand cycle, coût fixe supposé, pas d'exécution réelle. Statut : **HYPOTHÈSE soutenue** (tendance = gestion du risque), pas une preuve de gain.
+
+**Test horaire sur mèmecoins** (46 pools, 1 476 points) : le momentum de rang est **négatif** (IC −0,068 ; p≈0,005) : les gagnants des heures précédentes ont tendance à redescendre à 24 h ; rebond après +50 % : non significatif (28 événements) ; volume : non significatif. Faible puissance, pools survivants : **HYPOTHÈSE**.
