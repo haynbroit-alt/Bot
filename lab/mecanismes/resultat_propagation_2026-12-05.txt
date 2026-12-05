@@ -1,0 +1,6 @@
+27 actifs, 8000 heures ; émetteurs ['BTCUSDT', 'ETHUSDT'] ; récepteurs 25 ; hors-échantillon = 3200 dernières heures
+profil de retard (émetteurs à t, récepteurs à t+k), hors-échantillon : k=0: +0.835  k=1: +0.005  k=2: -0.004  k=3: -0.024  k=4: -0.008  k=5: -0.031  k=6: -0.017
+TEST UNIQUE retard 1 h : rho = +0.0046, p circulaire (unilatéral +) = 0.3852  -> non démontré
+EXPLOITABILITÉ : 76 signaux hors-échantillon ; rendement brut moyen sur 1 h +0.199 %, net de 0,50 % de coûts aller-retour -0.301 %
+   comparaison au hasard (mêmes nombre d'heures tirées au hasard) : brut moyen -0.002 % ; part des tirages >= signal : 0.005
+   (le coût de 0,50 % par aller-retour est un ordre de grandeur réaliste pour un petit compte sur marché au comptant ; sans frais maker/VIP)
