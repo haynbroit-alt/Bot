@@ -1,0 +1,39 @@
+=== ANCRAGE (H3 + nombres ronds) ===
+données 786ee3334773cb92; 315 actifs; 3398 jours
+H1 résistance sur nombre rond (rejet -> baisse attendue): n ronds découverte 5497 / hors-éch. 5040 (placebo 21775 / 20643) ; lendemain rond -0.210 % vs placebo -0.295 % ; effet (signe attendu) découverte -0.080 %, hors-éch. -0.084 %, p 0.6957 -> —
+H2 support sur nombre rond (rebond -> hausse attendue): n ronds découverte 5161 / hors-éch. 5621 (placebo 19797 / 22580) ; lendemain rond -0.007 % vs placebo +0.012 % ; effet (signe attendu) découverte +0.146 %, hors-éch. -0.020 %, p 0.5642 -> —
+H3 ancrage plus haut 365 j : IC découverte +0.0071, hors-éch. +0.0652 (t +3.26, p 0.0006) -> SURVIT ; achat 20 % plus proches, net : excès +0.414 %/sem (t +1.38, p 0.0831), découverte -0.166 %/sem
+
+=== ANCRAGE attaque ===
+données 786ee3334773cb92; semaines 329 (hors-éch. 132)
+IC proximité brut : hors-éch. +0.0652 (t +3.26) ; momentum 60 j seul : +0.0067 (t +0.42)
+IC proximité RÉSIDUEL (sans momentum ni volatilité) : découverte +0.0147, hors-éch. +0.0355 (t +2.74)
+
+=== RÉGIMES robustesse ===
+données 786ee3334773cb92 ; 315 actifs ; walk-forward annuel, coût 0.25 %/rotation
+MA 30 vol10: années 7  méta>unique 6/7 (p=0.062)  méta>règle-simple 5/7   rend./an  méta  +57.7  unique  +21.1  mom-si-tendance  +52.6
+MA 30 vol20: années 7  méta>unique 5/7 (p=0.227)  méta>règle-simple 4/7   rend./an  méta  +62.1  unique  +21.1  mom-si-tendance  +52.6
+MA 30 vol40: années 7  méta>unique 4/7 (p=0.500)  méta>règle-simple 4/7   rend./an  méta  +37.3  unique  +21.1  mom-si-tendance  +52.6
+MA 50 vol10: années 7  méta>unique 7/7 (p=0.008)  méta>règle-simple 4/7   rend./an  méta  +67.8  unique  +30.1  mom-si-tendance  +61.1
+MA 50 vol20: années 7  méta>unique 6/7 (p=0.062)  méta>règle-simple 6/7   rend./an  méta  +76.0  unique  +30.1  mom-si-tendance  +61.1
+MA 50 vol40: années 7  méta>unique 4/7 (p=0.500)  méta>règle-simple 5/7   rend./an  méta  +53.9  unique  +30.1  mom-si-tendance  +61.1
+MA100 vol10: années 7  méta>unique 5/7 (p=0.227)  méta>règle-simple 3/7   rend./an  méta  +26.4  unique  +21.1  mom-si-tendance  +39.9
+MA100 vol20: années 7  méta>unique 4/7 (p=0.500)  méta>règle-simple 5/7   rend./an  méta  +58.3  unique  +21.1  mom-si-tendance  +39.9
+MA100 vol40: années 7  méta>unique 4/7 (p=0.500)  méta>règle-simple 5/7   rend./an  méta  +34.6  unique  +21.1  mom-si-tendance  +39.9
+MA200 vol10: années 7  méta>unique 5/7 (p=0.227)  méta>règle-simple 4/7   rend./an  méta  +31.5  unique  +29.8  mom-si-tendance  +38.9
+MA200 vol20: années 7  méta>unique 4/7 (p=0.500)  méta>règle-simple 4/7   rend./an  méta  +51.3  unique  +29.8  mom-si-tendance  +38.9
+MA200 vol40: années 7  méta>unique 1/7 (p=0.992)  méta>règle-simple 2/7   rend./an  méta  -30.7  unique  +29.8  mom-si-tendance  +38.9
+
+Part moyenne d'années où le méta bat la meilleure unique : 65 % ; bat la règle simple « momentum si tendance haussière » : 61 %
+Variantes avec p<0,05/12 (méta>unique) : 0/12 ; rendement moyen annuel méta +43.8 % vs unique +25.5 % vs règle simple +48.1 %
+
+Univers réduit ['BTCUSDT', 'ETHUSDT', 'BNBUSDT', 'SOLUSDT', 'XRPUSDT'] (MA50/vol20) : méta>unique 3/7 ; rend./an méta +87.6 % unique +85.4 % toujours +72.6 %
+        meta  unique  mom_si_tend  toujours
+annee                                      
+2020   139.9   126.7         85.4     138.0
+2021   364.7   372.2        378.7     300.2
+2022  -140.6   -73.0        -46.0     -96.3
+2023   111.4   120.4        107.4     121.1
+2024   108.0   102.8         87.8      99.9
+2025    38.7    42.5         44.0      11.7
+2026    -8.6   -93.6        -25.0     -66.2

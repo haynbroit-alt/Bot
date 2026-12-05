@@ -40,3 +40,9 @@ Survivants (univers crypto actuel), un seul cycle de marché, puissance statisti
 2. Jetons neufs : 20 000 pools -> règle gelée -> vérificateur indépendant.
 3. Comportement HB/M/K : premier test à 100 pools avec résultats à 60 min, seuil global.
 4. Nettoyer le biais des survivants (archives de paires retirées) : à vérifier.
+
+## Mise à jour 2026-12-05 soir — SANS biais des survivants (336 actifs, empreinte 786ee3334773cb92, 194 paires délistées ajoutées)
+- Hors-échantillon : indice −19,4 %/an (avant +2,9), momentum −38,5 % (avant +18,3), tendance −3,8 % (avant +16,1), méta-régimes +11,5 % (avant +61,6) : le biais des survivants gonflait massivement les gains.
+- Ancrage plus haut 365 j : IC brut hors-éch. +0,065 (t 3,26) mais IC découverte seulement +0,007 ; résiduel (sans momentum ni volatilité) découverte +0,015 / hors-éch. +0,036 (t 2,74) ; achat net des 20 % plus proches : +0,41 %/sem hors-éch. (t 1,38, p 0,083) mais −0,17 %/sem en découverte -> INSTABLE : PISTE FRAGILISÉE.
+- Nombres ronds : toujours nuls (p 0,70 et 0,56).
+- Comportement HB/M/K : 84 pools avec transactions (cible 100 avec résultats à 60 min) : tout INCONNU.
