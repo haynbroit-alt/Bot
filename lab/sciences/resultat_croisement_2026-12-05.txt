@@ -1,0 +1,23 @@
+données bfeec5e423c4c850 ; 121 actifs ; 163 points non chevauchants (découverte 97, hors-échantillon 66) ; seuil Bonferroni 0.0029
+
+test                              attendu   rho_découv  rho_hors   p_circ_hors   verdict
+S1->ret20                       -       +0.067     +0.009      0.500       —
+S1->vol20                       +       +0.170     +0.196      0.136       —
+S1->dd20                        -       -0.090     -0.081      0.288       —
+S2->ret20                       -       +0.011     +0.056      0.712       —
+S2->vol20                       +       +0.200     +0.145      0.152       —
+S2->dd20                        -       -0.091     -0.037      0.394       —
+S3->ret20                       -       -0.106     -0.151      0.121       —
+S3->vol20                       +       -0.358     +0.200      0.288       —
+S3->dd20                        -       +0.119     -0.155      0.182       —
+S4->ret20                       +       +0.145     -0.079      0.667       —
+S4->vol20                       -       +0.323     +0.274      0.985       —
+S4->dd20                        +       -0.133     -0.103      0.758       —
+S5->ret20                       +       +0.060     -0.242      0.970       —
+S5->vol20                       -       +0.104     -0.051      0.394       —
+S5->dd20                        +       -0.007     -0.148      0.909       —
+
+S6 contagion (autocorr lag-1 du nombre d'actifs en chute <= -8 %) : r = +0.103, p circulaire 0.0005  -> SURVIT   (a-t-il une cause commune ? voir limites)
+S7 loterie (IC rang MAX30 -> rendement 7 j) : découverte -0.0628, hors-échantillon -0.0803, t par blocs -5.40, p(unilatéral, signe -) 0.0000  -> SURVIT
+
+Survivants (hors S6/S7) : 0/15 ; attendus par pur hasard au seuil 0,05 sans correction : 0.8
