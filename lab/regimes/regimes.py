@@ -64,3 +64,5 @@ print_(f"\nTEST D'EN-TÊTE : le méta bat-il la meilleure unique ? différence {
 v = "NON PROUVÉ" if p >= 0.05 or obs <= 0 else "PASSE le test unique (reste à confirmer en avant, 1 seul cycle)"
 print_("VERDICT : " + v)
 open(sys.argv[2], "w").write("\n".join(out) + "\n")
+
+if len(sys.argv) > 3: R.to_csv(sys.argv[3])
