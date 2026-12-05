@@ -29,3 +29,4 @@
 {"type": "cloture", "pool": "FT8B31FEs7G7AsRhwt6FPqUpn6opqxry9pUtQXBX4Txo", "ts": 1796496221.3042252, "valeur": 15.553819, "net": -0.23730905000000002, "raison": "sortie 60 min", "age_min": 60.00850195089976}
 {"type": "cloture", "pool": "2ECzj1oBhHnPkmao2KzVyM98fRs6dQ6dwW9N9DvQxPRW", "ts": 1796496222.6918433, "valeur": 18.684035, "net": -0.08079824999999996, "raison": "sortie 60 min", "age_min": 60.0083762605985}
 {"type": "cloture", "pool": "5TVfsbAu8Rr4tiQEHMXgnssQqt1DwTqZCLj9xCKbGcx4", "ts": 1796496224.0894897, "net": -1.0, "raison": "jetons pi\u00e9g\u00e9s (pas de route de revente \u00e0 60 min)"}
+{"type": "cloture", "pool": "2XFHjSHpufipvCHeGimsCvSK1ZiMCbHf5N4kcmoV5T6n", "ts": 1796496225.4110444, "valeur": 18.873481, "net": -0.07132594999999997, "raison": "sortie 60 min", "age_min": 60.01123095750809}
