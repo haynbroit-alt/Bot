@@ -1,0 +1,669 @@
+[
+ {
+  "schema": "chute_10",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 53,
+   "moy": 0.0032921532569022264,
+   "part_pos": 0.6037735849056604,
+   "lo": -0.006029345733647385,
+   "hi": 0.01512616680966244,
+   "p_signe": 0.16897782228771874
+  },
+  "crypto_holdout": {
+   "n_actifs": 110,
+   "moy": -0.012917876055352684,
+   "part_pos": 0.3181818181818182,
+   "lo": -0.022783109011029274,
+   "hi": -0.0049735851154746324,
+   "p_signe": 0.00017238430132681816
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": {
+   "n_actifs": 6,
+   "moy": 0.015988779235612566,
+   "part_pos": 0.5,
+   "lo": -0.013130204856474141,
+   "hi": 0.05084861813966798,
+   "p_signe": 1.3125
+  }
+ },
+ {
+  "schema": "chute_20",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 11,
+   "moy": 0.009592307287927728,
+   "part_pos": 0.6363636363636364,
+   "lo": -0.017673208954019064,
+   "hi": 0.044413520796575685,
+   "p_signe": 0.548828125
+  },
+  "crypto_holdout": {
+   "n_actifs": 6,
+   "moy": -0.05003771381415401,
+   "part_pos": 0.16666666666666666,
+   "lo": -0.18028667696203074,
+   "hi": 0.0418800509363218,
+   "p_signe": 0.21875
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "pompe_15",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 49,
+   "moy": -0.0006446302187029697,
+   "part_pos": 0.4489795918367347,
+   "lo": -0.014978038471597321,
+   "hi": 0.012163442316194319,
+   "p_signe": 0.5681724128491652
+  },
+  "crypto_holdout": {
+   "n_actifs": 90,
+   "moy": -0.009100762195006119,
+   "part_pos": 0.4111111111111111,
+   "lo": -0.023846614579539377,
+   "hi": 0.004276422141181331,
+   "p_signe": 0.11334435404342065
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "volume_x3",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 53,
+   "moy": -0.00043185913759092735,
+   "part_pos": 0.5283018867924528,
+   "lo": -0.0064774994028157775,
+   "hi": 0.00598078827932013,
+   "p_signe": 0.7838463022094988
+  },
+  "crypto_holdout": {
+   "n_actifs": 120,
+   "moy": -0.009396392652259004,
+   "part_pos": 0.3416666666666667,
+   "lo": -0.016719017941111188,
+   "hi": -0.0039018720235378464,
+   "p_signe": 0.00066672389700352
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": {
+   "n_actifs": 15,
+   "moy": 0.0009962498598443154,
+   "part_pos": 0.4666666666666667,
+   "lo": -0.008109469588418365,
+   "hi": 0.011492818244323142,
+   "p_signe": 1.0
+  }
+ },
+ {
+  "schema": "cassure_20j",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 53,
+   "moy": 0.0022213397559391846,
+   "part_pos": 0.5283018867924528,
+   "lo": -0.0028853120752326796,
+   "hi": 0.007457682237276565,
+   "p_signe": 0.7838463022094988
+  },
+  "crypto_holdout": {
+   "n_actifs": 120,
+   "moy": -0.006311164829902837,
+   "part_pos": 0.39166666666666666,
+   "lo": -0.01341022320088877,
+   "hi": -0.0012165237865937267,
+   "p_signe": 0.022082715809704306
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": {
+   "n_actifs": 17,
+   "moy": -0.0034628830435027604,
+   "part_pos": 0.4117647058823529,
+   "lo": -0.010404108527293015,
+   "hi": 0.00246981750622261,
+   "p_signe": 0.629058837890625
+  }
+ },
+ {
+  "schema": "3_baisses",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 54,
+   "moy": -8.125583291370863e-05,
+   "part_pos": 0.5555555555555556,
+   "lo": -0.0045759020809158805,
+   "hi": 0.0036007087216948,
+   "p_signe": 0.4966174353179338
+  },
+  "crypto_holdout": {
+   "n_actifs": 121,
+   "moy": -0.003291367040232971,
+   "part_pos": 0.6528925619834711,
+   "lo": -0.01066749242126626,
+   "hi": 0.0009255578912481599,
+   "p_signe": 0.000983028497126898
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": {
+   "n_actifs": 18,
+   "moy": 0.01626745833953845,
+   "part_pos": 0.8888888888888888,
+   "lo": 0.0023989516022632678,
+   "hi": 0.04309553099953385,
+   "p_signe": 0.001312255859375
+  }
+ },
+ {
+  "schema": "5_baisses_sur_7",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 54,
+   "moy": -0.0022181574513343927,
+   "part_pos": 0.42592592592592593,
+   "lo": -0.0060567516915569185,
+   "hi": 0.00016059301044631834,
+   "p_signe": 0.34089094122009733
+  },
+  "crypto_holdout": {
+   "n_actifs": 121,
+   "moy": -0.004334223775015511,
+   "part_pos": 0.5619834710743802,
+   "lo": -0.011629771677864052,
+   "hi": -0.00016448890851402076,
+   "p_signe": 0.20292429055143815
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": {
+   "n_actifs": 20,
+   "moy": 0.003011540602731303,
+   "part_pos": 0.7,
+   "lo": -0.005412123584920601,
+   "hi": 0.011823762617934311,
+   "p_signe": 0.11531829833984375
+  }
+ },
+ {
+  "schema": "bas_90j",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 52,
+   "moy": -0.0006656551850121144,
+   "part_pos": 0.46153846153846156,
+   "lo": -0.0026318899058045044,
+   "hi": 0.0011335481419974375,
+   "p_signe": 0.6778086391424605
+  },
+  "crypto_holdout": {
+   "n_actifs": 120,
+   "moy": -0.004105696227260686,
+   "part_pos": 0.625,
+   "lo": -0.011772121898435966,
+   "hi": -0.00013210238258021606,
+   "p_signe": 0.007846593122439764
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": {
+   "n_actifs": 18,
+   "moy": 0.0010210069747351052,
+   "part_pos": 0.6111111111111112,
+   "lo": -0.008599941177939618,
+   "hi": 0.007014963414272212,
+   "p_signe": 0.480682373046875
+  }
+ },
+ {
+  "schema": "compression",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 54,
+   "moy": -0.0025399589079715458,
+   "part_pos": 0.3333333333333333,
+   "lo": -0.006540742077677523,
+   "hi": 0.00032719333801914754,
+   "p_signe": 0.019834326728068286
+  },
+  "crypto_holdout": {
+   "n_actifs": 121,
+   "moy": -0.006871832372196128,
+   "part_pos": 0.4049586776859504,
+   "lo": -0.014114829422956405,
+   "hi": -0.002940114524111745,
+   "p_signe": 0.045051739725735895
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": {
+   "n_actifs": 18,
+   "moy": 0.006356481789939839,
+   "part_pos": 0.7222222222222222,
+   "lo": -0.0016202015382369933,
+   "hi": 0.014451797877244587,
+   "p_signe": 0.09625244140625
+  }
+ },
+ {
+  "schema": "grande_amplitude",
+  "h": 1,
+  "crypto_decouverte": {
+   "n_actifs": 44,
+   "moy": -0.0023468473630705584,
+   "part_pos": 0.2727272727272727,
+   "lo": -0.013200919235861466,
+   "hi": 0.010187980322640483,
+   "p_signe": 0.003657766827927844
+  },
+  "crypto_holdout": {
+   "n_actifs": 88,
+   "moy": -0.010181903630610748,
+   "part_pos": 0.3977272727272727,
+   "lo": -0.024118601165019633,
+   "hi": 0.002029260274915477,
+   "p_signe": 0.06934604368506442
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "chute_10",
+  "h": 3,
+  "crypto_decouverte": {
+   "n_actifs": 47,
+   "moy": -0.0023808142104359306,
+   "part_pos": 0.425531914893617,
+   "lo": -0.013723357930583352,
+   "hi": 0.008119789994614702,
+   "p_signe": 0.38169339766321286
+  },
+  "crypto_holdout": {
+   "n_actifs": 69,
+   "moy": 0.001989553732350806,
+   "part_pos": 0.37681159420289856,
+   "lo": -0.0242368610857092,
+   "hi": 0.04496133287456873,
+   "p_signe": 0.053289363816513634
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "chute_20",
+  "h": 3,
+  "crypto_decouverte": null,
+  "crypto_holdout": null,
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "pompe_15",
+  "h": 3,
+  "crypto_decouverte": {
+   "n_actifs": 34,
+   "moy": 0.019409124018133533,
+   "part_pos": 0.5,
+   "lo": -0.01210419831853215,
+   "hi": 0.059097077412876856,
+   "p_signe": 1.1358337595593184
+  },
+  "crypto_holdout": {
+   "n_actifs": 23,
+   "moy": -0.019592136689840372,
+   "part_pos": 0.4782608695652174,
+   "lo": -0.0708221178843649,
+   "hi": 0.02481245018838733,
+   "p_signe": 1.0
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "volume_x3",
+  "h": 3,
+  "crypto_decouverte": {
+   "n_actifs": 51,
+   "moy": 0.005987419239006954,
+   "part_pos": 0.5686274509803921,
+   "lo": -0.006583926092055457,
+   "hi": 0.01886150467851903,
+   "p_signe": 0.4010619910279374
+  },
+  "crypto_holdout": {
+   "n_actifs": 114,
+   "moy": -0.00996464441358002,
+   "part_pos": 0.40350877192982454,
+   "lo": -0.01960081102167906,
+   "hi": 1.92699420922094e-06,
+   "p_signe": 0.048724686398681945
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "cassure_20j",
+  "h": 3,
+  "crypto_decouverte": {
+   "n_actifs": 51,
+   "moy": 0.005113170804564044,
+   "part_pos": 0.5294117647058824,
+   "lo": -0.006039691623504891,
+   "hi": 0.022105348668637836,
+   "p_signe": 0.7797679305530743
+  },
+  "crypto_holdout": {
+   "n_actifs": 115,
+   "moy": -0.004335371111567563,
+   "part_pos": 0.4434782608695652,
+   "lo": -0.012036074252355429,
+   "hi": 0.004514362459423364,
+   "p_signe": 0.26305395754293526
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "3_baisses",
+  "h": 3,
+  "crypto_decouverte": {
+   "n_actifs": 53,
+   "moy": -0.0019159584385036853,
+   "part_pos": 0.5094339622641509,
+   "lo": -0.008820289778730846,
+   "hi": 0.004858295674534467,
+   "p_signe": 1.0
+  },
+  "crypto_holdout": {
+   "n_actifs": 120,
+   "moy": -0.003003985667761767,
+   "part_pos": 0.4666666666666667,
+   "lo": -0.009569781654366848,
+   "hi": 0.0026514500269750824,
+   "p_signe": 0.5229909838899945
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "5_baisses_sur_7",
+  "h": 3,
+  "crypto_decouverte": {
+   "n_actifs": 54,
+   "moy": -0.005334897508679221,
+   "part_pos": 0.3148148148148148,
+   "lo": -0.011088979270275945,
+   "hi": -0.00028724396710572256,
+   "p_signe": 0.009073340339587177
+  },
+  "crypto_holdout": {
+   "n_actifs": 121,
+   "moy": -0.0038866673563344952,
+   "part_pos": 0.49586776859504134,
+   "lo": -0.010877924153760075,
+   "hi": 0.0010810847203699123,
+   "p_signe": 1.0
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": {
+   "n_actifs": 12,
+   "moy": 0.018429134188342633,
+   "part_pos": 0.6666666666666666,
+   "lo": -0.004152056494075314,
+   "hi": 0.045473892761856705,
+   "p_signe": 0.3876953125
+  }
+ },
+ {
+  "schema": "bas_90j",
+  "h": 3,
+  "crypto_decouverte": {
+   "n_actifs": 50,
+   "moy": -0.0015453854710728871,
+   "part_pos": 0.52,
+   "lo": -0.005905816094682417,
+   "hi": 0.0025640171447531526,
+   "p_signe": 0.887724827340783
+  },
+  "crypto_holdout": {
+   "n_actifs": 119,
+   "moy": -0.0045043645491120434,
+   "part_pos": 0.4789915966386555,
+   "lo": -0.010557310642669336,
+   "hi": -0.0004113934939761263,
+   "p_signe": 0.7140263124847867
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": {
+   "n_actifs": 14,
+   "moy": -0.0046140584942133646,
+   "part_pos": 0.6428571428571429,
+   "lo": -0.03849313803251703,
+   "hi": 0.01947885331188504,
+   "p_signe": 0.4239501953125
+  }
+ },
+ {
+  "schema": "compression",
+  "h": 3,
+  "crypto_decouverte": {
+   "n_actifs": 54,
+   "moy": -0.0036244442405320345,
+   "part_pos": 0.4074074074074074,
+   "lo": -0.012169559372053764,
+   "hi": 0.0035431660193700034,
+   "p_signe": 0.22032849417661104
+  },
+  "crypto_holdout": {
+   "n_actifs": 119,
+   "moy": -0.006728695851522236,
+   "part_pos": 0.37815126050420167,
+   "lo": -0.013489646133289254,
+   "hi": -0.0011039319133258772,
+   "p_signe": 0.00996632433799527
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "grande_amplitude",
+  "h": 3,
+  "crypto_decouverte": {
+   "n_actifs": 13,
+   "moy": 0.009165094531051757,
+   "part_pos": 0.5384615384615384,
+   "lo": -0.02102102500648551,
+   "hi": 0.05030486151695064,
+   "p_signe": 1.0
+  },
+  "crypto_holdout": {
+   "n_actifs": 18,
+   "moy": -0.002419765250013343,
+   "part_pos": 0.5555555555555556,
+   "lo": -0.031457936232047054,
+   "hi": 0.02801169134585301,
+   "p_signe": 0.8145294189453125
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "chute_10",
+  "h": 7,
+  "crypto_decouverte": {
+   "n_actifs": 24,
+   "moy": -0.0011237867308992778,
+   "part_pos": 0.5833333333333334,
+   "lo": -0.027466379764889477,
+   "hi": 0.021269466109639937,
+   "p_signe": 0.5412561893463135
+  },
+  "crypto_holdout": {
+   "n_actifs": 9,
+   "moy": -0.04257022345133574,
+   "part_pos": 0.2222222222222222,
+   "lo": -0.11055885044921199,
+   "hi": 0.020952583081440646,
+   "p_signe": 0.1796875
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "chute_20",
+  "h": 7,
+  "crypto_decouverte": null,
+  "crypto_holdout": null,
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "pompe_15",
+  "h": 7,
+  "crypto_decouverte": null,
+  "crypto_holdout": null,
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "volume_x3",
+  "h": 7,
+  "crypto_decouverte": {
+   "n_actifs": 39,
+   "moy": 0.006834445928197981,
+   "part_pos": 0.4358974358974359,
+   "lo": -0.01805298759151492,
+   "hi": 0.03822089056390667,
+   "p_signe": 0.5223973804968409
+  },
+  "crypto_holdout": {
+   "n_actifs": 80,
+   "moy": 0.00043579303382231503,
+   "part_pos": 0.4125,
+   "lo": -0.021708433985038526,
+   "hi": 0.020645908618367934,
+   "p_signe": 0.1456354544029827
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "cassure_20j",
+  "h": 7,
+  "crypto_decouverte": {
+   "n_actifs": 44,
+   "moy": 0.004902521461611528,
+   "part_pos": 0.5681818181818182,
+   "lo": -0.012768574272735783,
+   "hi": 0.024649082391490724,
+   "p_signe": 0.4513808323961257
+  },
+  "crypto_holdout": {
+   "n_actifs": 92,
+   "moy": -0.00047758864679445565,
+   "part_pos": 0.42391304347826086,
+   "lo": -0.0165512836209839,
+   "hi": 0.018511203782444183,
+   "p_signe": 0.17498389846296153
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "3_baisses",
+  "h": 7,
+  "crypto_decouverte": {
+   "n_actifs": 49,
+   "moy": -0.0064567545050887905,
+   "part_pos": 0.42857142857142855,
+   "lo": -0.018438997096507002,
+   "hi": 0.006358689498422323,
+   "p_signe": 0.3916029105474905
+  },
+  "crypto_holdout": {
+   "n_actifs": 110,
+   "moy": 0.0023386701533857613,
+   "part_pos": 0.509090909090909,
+   "lo": -0.006104192797349059,
+   "hi": 0.011737422068023562,
+   "p_signe": 0.9240973917982829
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "5_baisses_sur_7",
+  "h": 7,
+  "crypto_decouverte": {
+   "n_actifs": 53,
+   "moy": -0.0049033898374562,
+   "part_pos": 0.41509433962264153,
+   "lo": -0.0186422634955942,
+   "hi": 0.008216835333091258,
+   "p_signe": 0.27167916606550335
+  },
+  "crypto_holdout": {
+   "n_actifs": 119,
+   "moy": -0.0050623564709845,
+   "part_pos": 0.4789915966386555,
+   "lo": -0.01233197485750159,
+   "hi": 0.001684898528321908,
+   "p_signe": 0.7140263124847867
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "bas_90j",
+  "h": 7,
+  "crypto_decouverte": {
+   "n_actifs": 49,
+   "moy": -0.004393097045202179,
+   "part_pos": 0.5306122448979592,
+   "lo": -0.01406763480189835,
+   "hi": 0.0042053311489205665,
+   "p_signe": 0.7754496546815659
+  },
+  "crypto_holdout": {
+   "n_actifs": 114,
+   "moy": -0.0018212167066139337,
+   "part_pos": 0.5263157894736842,
+   "lo": -0.00792152506683249,
+   "hi": 0.0036182382007888254,
+   "p_signe": 0.63976936864295
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "compression",
+  "h": 7,
+  "crypto_decouverte": {
+   "n_actifs": 50,
+   "moy": 0.003995388122713312,
+   "part_pos": 0.6,
+   "lo": -0.00723890845040961,
+   "hi": 0.015168082153197869,
+   "p_signe": 0.20263875106454066
+  },
+  "crypto_holdout": {
+   "n_actifs": 112,
+   "moy": -0.011260908473278033,
+   "part_pos": 0.35714285714285715,
+   "lo": -0.01975727611767876,
+   "hi": -0.0029139683171332718,
+   "p_signe": 0.0032169399516518344
+  },
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ },
+ {
+  "schema": "grande_amplitude",
+  "h": 7,
+  "crypto_decouverte": null,
+  "crypto_holdout": null,
+  "tokenises_decouverte": null,
+  "tokenises_holdout": null
+ }
+]
