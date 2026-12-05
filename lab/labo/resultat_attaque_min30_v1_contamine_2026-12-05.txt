@@ -1,0 +1,12 @@
+univers 1 M$                   holdout n=135  excès net/an +20.9% IC95 [-7.4%;+47.7%]  brut +25.3%  coût x4 +7.5%
+univers 10 M$                  holdout n=118  excès net/an +28.4% IC95 [-1.7%;+53.8%]  brut +32.4%  coût x4 +16.3%
+univers 1 M$, entrée +1 jour   holdout n=135  excès net/an +22.2% IC95 [-7.2%;+50.4%]  brut +26.6%  coût x4 +8.7%
+
+Excès net par période de 7 j, moyenne annualisée par année (information):
+  2020: +112.8%  (n=31, part >0 0.55)
+  2021: +17.7%  (n=52, part >0 0.35)
+  2022: -8.5%  (n=52, part >0 0.56)
+  2023: -12.1%  (n=52, part >0 0.48)
+  2024: +16.9%  (n=53, part >0 0.60)
+  2025: +23.0%  (n=52, part >0 0.73)
+  2026: +7.2%  (n=34, part >0 0.62)
