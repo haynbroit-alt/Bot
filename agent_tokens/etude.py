@@ -10,6 +10,10 @@ JOURNAL = os.path.join(ICI, "journal_essais.jsonl"); ESSAIS_ANTERIEURS = 183   #
 def cout_cote(S, liq):
     """fraction perdue sur un côté (achat ou vente) : frais + impact du produit constant (quote ~ liq/2), plafonné."""
     return min(0.95, FRAIS + S / (liq / 2.0))
+P_PIEGE = 0.32      # part de jetons achetables mais SANS route de revente (calibration Jupiter, liq >= 5000 $, 12/37 ; IC ~18-50 %) : l'achat aveugle les subit, le contrôle de revente avant achat les évite
+def ajuster_piege(r_vendable, p=P_PIEGE, controle=False):
+    """espérance par achat : sans contrôle de revente, une part p du capital est perdue en totalité ; avec contrôle (devis de revente avant achat), le piège à l'entrée est évité (reste le retrait de liquidité après achat, déjà simulé)."""
+    return r_vendable if controle else (1 - p) * r_vendable + p * (-1.0)
 def negociable(S, liq): return liq is not None and liq == liq and liq >= max(MIN_LIQ_MULT * S, MIN_LIQ)
 def simuler(prix, liq, E, X, stop=None, tp=None, S=TAILLE, ages=None):
     """prix/liq : dict {slot: valeur|None} ; créneau ABSENT du dict = non observé (pool trop jeune ou instantané raté) -> pas de perte inventée ; créneau PRÉSENT avec prix vide = pool disparu = perte totale.
