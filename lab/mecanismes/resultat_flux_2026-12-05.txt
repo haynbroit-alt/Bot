@@ -1,0 +1,7 @@
+données bfeec5e423c4c850; stablecoins DefiLlama (3294 jours) ; 119 points non chevauchants de 28 j (découverte 71, hors-échantillon 48)
+A. flux stablecoins (croissance 28 j, moins sa moyenne passée) -> rendement indice des 28 j suivants : rho découverte +0.141, hors-éch. -0.147, p circ. 0.8950  -> —
+   DIRECTION : prix passé -> flux futur : rho hors-éch. +0.174  (si > flux->prix, le prix PRÉCÈDE l'argent : causalité inverse) ; sur tout l'échantillon flux->prix +0.032 vs prix->flux +0.167
+B1. déséquilibre acheteur de l'indice (3 j) -> rendement indice du lendemain : rho découverte -0.002, hors-éch. -0.007, p circ. 0.6178  -> —
+B2. IC de rang du déséquilibre (3 j) -> rendement du lendemain : découverte -0.0032, hors-éch. -0.0003 (t blocs 10 j -0.24)
+    achat comptant des 20 % plus forts déséquilibres, net de coûts : par jour -0.162 % vs univers -0.041 % ; différence -0.120 %/jour (t -4.03) ; découverte -0.061
+    même différence AVANT coûts de rotation : +0.055 %/jour (indicatif : rotation moyenne ~70 %/jour)

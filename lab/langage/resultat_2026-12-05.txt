@@ -1,0 +1,14 @@
+BTC : 3398 jours, découverte jusqu'à l'index 2064 ; 39 tests ; Bonferroni 0.0013
+gagnants en découverte (p < 0.0013) : 5
+  fng                    -> vol1: découverte IC -0.196 (p 1.5e-17) | holdout BTC IC -0.111 (p 0.000) | holdout ETH IC -0.069 (p 0.011) -> RÉPLIQUÉ (BTC+ETH)
+  nouveaute              -> vol1: découverte IC -0.125 (p 1.7e-08) | holdout BTC IC -0.042 (p 0.126) | holdout ETH IC -0.024 (p 0.383) 
+  attention              -> vol1: découverte IC +0.124 (p 2.3e-08) | holdout BTC IC +0.097 (p 0.000) | holdout ETH IC +0.090 (p 0.001) -> RÉPLIQUÉ (BTC+ETH)
+  peur                   -> vol1: découverte IC +0.095 (p 1.9e-05) | holdout BTC IC -0.010 (p 0.705) | holdout ETH IC -0.002 (p 0.952) 
+  engagement             -> vol1: découverte IC +0.073 (p 1.2e-03) | holdout BTC IC +0.076 (p 0.005) | holdout ETH IC +0.060 (p 0.027) -> RÉPLIQUÉ (BTC+ETH)
+  avidite                -> vol1: découverte IC -0.057 (p 1.1e-02) | holdout BTC IC +0.007 (p 0.792) | holdout ETH IC -0.015 (p 0.587) 
+  engagement             -> ret3: découverte IC +0.086 (p 2.7e-02) | holdout BTC IC -0.031 (p 0.514) | holdout ETH IC -0.020 (p 0.668) 
+  silence                -> vol1: découverte IC -0.043 (p 5.2e-02) | holdout BTC IC -0.038 (p 0.164) | holdout ETH IC -0.017 (p 0.548) 
+
+TÉMOIN (décalage circulaire, 300 tirages) : |t| max observé en holdout BTC = 4.08 ; p familial = 0.528
+VOLATILITÉ BTC (hors échantillon, n=1329) : MSE HAR 0.3086 -> HAR + langage 0.3090  (-0.13%) ; IC95 du gain [-0.0024;+0.0016]
+VOLATILITÉ ETH (hors échantillon, n=1329) : MSE HAR 0.2727 -> HAR + langage 0.2744  (-0.62%) ; IC95 du gain [-0.0040;+0.0006]

@@ -1,0 +1,1148 @@
+[
+ {
+  "nom": "Pump Inu / SOL",
+  "liq": 353.7818,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Maxi cat / SOL",
+  "liq": 952.8409,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "CHIMP / SOL",
+  "liq": 1275.2373,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "CUANT / SOL",
+  "liq": 11249.2438,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.023187500000000028,
+  "impact_achat": 0.01890284013762082,
+  "modele": 0.027111589136329325
+ },
+ {
+  "nom": "\ud83c\udf19 BUCK / SOL",
+  "liq": 95.5299,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "SIP-360 / SOL",
+  "liq": 1262.0399,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04692000000000007,
+  "impact_achat": 0.020916401223477116,
+  "modele": 0.08338943800429766
+ },
+ {
+  "nom": "MAXI / SOL",
+  "liq": 0.0114,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.99916725,
+  "impact_achat": 0.9998657196826796,
+  "modele": 7017.563859649123
+ },
+ {
+  "nom": "offline / SOL",
+  "liq": 1390.1526,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.0449157,
+  "impact_achat": 0.07956206370835976,
+  "modele": 0.07754763901459452
+ },
+ {
+  "nom": "BINGO / Blep",
+  "liq": 1901.4044,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.08086144999999989,
+  "impact_achat": 1.0,
+  "modele": 0.06207416370762579
+ },
+ {
+  "nom": "OOPS / SOL",
+  "liq": 1271.4702,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04688400000000004,
+  "impact_achat": 0.023317143295683188,
+  "modele": 0.08291928823813567
+ },
+ {
+  "nom": "MINER / SOL",
+  "liq": 0.3645,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Twin / SOL",
+  "liq": 6.8258,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "the coin / SOL",
+  "liq": 933.5089,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "BONSOIR / SOL",
+  "liq": 3257.0422,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.03855839999999999,
+  "impact_achat": 0.025733893714382644,
+  "modele": 0.04456216256577824
+ },
+ {
+  "nom": "Blep / SOL",
+  "liq": 21190.364,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.036923700000000004,
+  "impact_achat": 0.018427060900278455,
+  "modele": 0.02377530088676155
+ },
+ {
+  "nom": "Quanticular / WBTC",
+  "liq": 2407.683,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.05199619999999994,
+  "impact_achat": 0.0,
+  "modele": 0.053226965509994464
+ },
+ {
+  "nom": "iDown / AMC",
+  "liq": 2587.2185,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.038492699999999935,
+  "impact_achat": 0.019530150604349816,
+  "modele": 0.05092123838786712
+ },
+ {
+  "nom": "Quanticular B / SOL",
+  "liq": 0.0,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.98289545,
+  "impact_achat": 0.959303444988517,
+  "modele": null
+ },
+ {
+  "nom": "STEADY / SOL",
+  "liq": 80752.0963,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.005735950000000045,
+  "impact_achat": 0.0,
+  "modele": 0.020990686355717554
+ },
+ {
+  "nom": "WLFI / SOL",
+  "liq": 1418.2084,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04682629999999999,
+  "impact_achat": 0.0,
+  "modele": 0.07640919909937073
+ },
+ {
+  "nom": "goldinu / SOL",
+  "liq": 88.4265,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "$OMAHA / SOL",
+  "liq": 1261.1816,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04654404999999995,
+  "impact_achat": 0.01615389271004918,
+  "modele": 0.08343257783018719
+ },
+ {
+  "nom": "TIGE / SOL",
+  "liq": 1269.4402,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.0467907500000001,
+  "impact_achat": 0.020659960742004504,
+  "modele": 0.08301990436414414
+ },
+ {
+  "nom": "SpaceX / SOL",
+  "liq": 1277.7399,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04637619999999987,
+  "impact_achat": 0.02321369990206527,
+  "modele": 0.08261055164670056
+ },
+ {
+  "nom": "MOG / SOL",
+  "liq": 0.00171777289,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.9999292,
+  "impact_achat": 0.9999825122670817,
+  "modele": 46571.95070499558
+ },
+ {
+  "nom": "HALH / SOL",
+  "liq": 236.8408,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "John / ACR",
+  "liq": 1244.6899,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.052824800000000005,
+  "impact_achat": 1.0,
+  "modele": 0.08427303700303183
+ },
+ {
+  "nom": "O&amp;A / SOL",
+  "liq": 1269.1372,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04671369999999997,
+  "impact_achat": 0.020100819014015815,
+  "modele": 0.08303495004322622
+ },
+ {
+  "nom": "Quanticular / SOL",
+  "liq": 1730.8174,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04447325000000002,
+  "impact_achat": 0.018137488924648257,
+  "modele": 0.06622093584222113
+ },
+ {
+  "nom": "MIKUCOIN / SOL",
+  "liq": 2350.5296,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "income / SOL",
+  "liq": 118.2124,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "song / SOL",
+  "liq": 338.0206,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "ch / SOL",
+  "liq": 3095.7603,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "REBORN / SOL",
+  "liq": 432.2205,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "$BLEP / SOL",
+  "liq": 1411.8937,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.047074599999999966,
+  "impact_achat": 0.0,
+  "modele": 0.07666148945915688
+ },
+ {
+  "nom": "Worthless / USD1",
+  "liq": 2036.4421,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "FREEVAMP / SOL",
+  "liq": 1262.9055,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04687830000000004,
+  "impact_achat": 1.0,
+  "modele": 0.0833459906540909
+ },
+ {
+  "nom": "Jesus / SOL",
+  "liq": 1260.6246,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04690969999999994,
+  "impact_achat": 0.015785025490409676,
+  "modele": 0.08346060516350387
+ },
+ {
+  "nom": "kittylick / SOL",
+  "liq": 172.5739,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "MEOWX / SOL",
+  "liq": 1278.6644,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04676939999999996,
+  "impact_achat": 0.0145894878087718,
+  "modele": 0.08256528296244113
+ },
+ {
+  "nom": "baby blep / Blep",
+  "liq": 1854.6693,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.1021565000000001,
+  "impact_achat": 1.0,
+  "modele": 0.06313437441381059
+ },
+ {
+  "nom": "$secred / SOL",
+  "liq": 1265.5257,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.046348899999999915,
+  "impact_achat": 0.019524788709050354,
+  "modele": 0.08321483633244273
+ },
+ {
+  "nom": "OKKG / USDT",
+  "liq": 39070.9413,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.00020694999999992802,
+  "impact_achat": 0.0,
+  "modele": 0.02204755752838747
+ },
+ {
+  "nom": "HOURGLASS / SOL",
+  "liq": 1262.5231,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04676769999999997,
+  "impact_achat": 0.021524161784763872,
+  "modele": 0.08336517723913328
+ },
+ {
+  "nom": "INLAWS / SOL",
+  "liq": 1264.4338,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04646310000000009,
+  "impact_achat": 0.019528807047928746,
+  "modele": 0.0832694254139679
+ },
+ {
+  "nom": "sol / SOL",
+  "liq": 1925.1392,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "$stonk / SOL",
+  "liq": 38.4932,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "PIP / SOL",
+  "liq": 1264.3603,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04681685000000013,
+  "impact_achat": 0.021442795665228193,
+  "modele": 0.0832731034025665
+ },
+ {
+  "nom": "BITCOIN / SOL",
+  "liq": 1264.837,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04674665,
+  "impact_achat": 0.02811464019157628,
+  "modele": 0.08324925662358075
+ },
+ {
+  "nom": "$DOGE / SOL",
+  "liq": 1259.354,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04685355000000002,
+  "impact_achat": 0.018009286938203046,
+  "modele": 0.08352463247029826
+ },
+ {
+  "nom": "CATNIP / SOL",
+  "liq": 0.8496,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "greenlick / SOL",
+  "liq": 1074.25,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Stables / SOL",
+  "liq": 1262.5042,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04686254999999995,
+  "impact_achat": 0.01987458418764627,
+  "modele": 0.08336612583150219
+ },
+ {
+  "nom": "^*^ / SOL",
+  "liq": 1.0879,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "HUGLOCK / SOL",
+  "liq": 20866.4258,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.029671349999999874,
+  "impact_achat": 0.0,
+  "modele": 0.02383391007002263
+ },
+ {
+  "nom": "vrl / SOL",
+  "liq": 1555.0582,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "SpaceX / SOL",
+  "liq": 1278.3725,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04681469999999999,
+  "impact_achat": 0.02248699132664774,
+  "modele": 0.08257956894410667
+ },
+ {
+  "nom": "goldinu / SOL",
+  "liq": 1213.1751,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "TWO / SOL",
+  "liq": 1263.3783,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04689885000000005,
+  "impact_achat": 0.022029317604856605,
+  "modele": 0.08332228438623648
+ },
+ {
+  "nom": "AGI / VVV",
+  "liq": 2768.3848,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.0382281000000001,
+  "impact_achat": 0.0,
+  "modele": 0.048897716820291745
+ },
+ {
+  "nom": "ELIZABETH / SOL",
+  "liq": 1905.6136,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Ansem / ANSEM",
+  "liq": 322.1563,
+  "route": 0,
+  "err": "400"
+ },
+ {
+  "nom": "MGOAT / SOL",
+  "liq": 361.2587,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "WLFI / SOL",
+  "liq": 1273.8823,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04669000000000012,
+  "impact_achat": 0.011607493506630234,
+  "modele": 0.08280015037496008
+ },
+ {
+  "nom": "\u202eAIROL / SOL",
+  "liq": 558122.032,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.056790600000000024,
+  "impact_achat": 0.019452443373726352,
+  "modele": 0.020143337828312072
+ },
+ {
+  "nom": "MONY / SOL",
+  "liq": 2366.5288,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "JOB / SOL",
+  "liq": 1280.4703,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.046685549999999965,
+  "impact_achat": 0.006430153881986707,
+  "modele": 0.08247704456714068
+ },
+ {
+  "nom": "Winner / SOL",
+  "liq": 86.662,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "CLUVICULUR / SOL",
+  "liq": 1262.39,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04681750000000007,
+  "impact_achat": 0.0,
+  "modele": 0.08337185814209555
+ },
+ {
+  "nom": "Musk / SOL",
+  "liq": 1.4268,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Quanticular / WBTC",
+  "liq": 2136.3905,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.03881294999999996,
+  "impact_achat": 0.0,
+  "modele": 0.05744633764286071
+ },
+ {
+  "nom": "test / SOL",
+  "liq": 1269.4973,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.046963200000000094,
+  "impact_achat": 0.0032424834799831296,
+  "modele": 0.08301706982756088
+ },
+ {
+  "nom": "ghost / SOL",
+  "liq": 249.7557,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "WAGIE / SOL",
+  "liq": 558.1093,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "GINJA / SOL",
+  "liq": 1393.9129,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04689209999999999,
+  "impact_achat": 0.0,
+  "modele": 0.07739239517763269
+ },
+ {
+  "nom": "Sheeple / SOL",
+  "liq": 1266.3771,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04670524999999992,
+  "impact_achat": 0.011281705150380954,
+  "modele": 0.08317233626539837
+ },
+ {
+  "nom": "DEADLINE / SOL",
+  "liq": 1271.0069,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04682445000000013,
+  "impact_achat": 0.01144310973997999,
+  "modele": 0.08294222320901641
+ },
+ {
+  "nom": "$GOAT / SOL",
+  "liq": 1.0817,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "MCH / SOL",
+  "liq": 36.1223,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Mayuree / SOL",
+  "liq": 1272.8336,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.046499099999999904,
+  "impact_achat": 0.0256689294458067,
+  "modele": 0.0828518920305058
+ },
+ {
+  "nom": "MONEY / SOL",
+  "liq": 384.0472,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "SOLANA / SOL",
+  "liq": 1464.421,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04659475000000002,
+  "impact_achat": 0.0,
+  "modele": 0.07462909914566918
+ },
+ {
+  "nom": "CLCN / SOL",
+  "liq": 1276.0985,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04692430000000003,
+  "impact_achat": 0.015400145228357809,
+  "modele": 0.08269108536684276
+ },
+ {
+  "nom": "Quanticular / LOOKSMAX",
+  "liq": 1114.1103,
+  "route": 0,
+  "err": "400"
+ },
+ {
+  "nom": "BTCTPFP / SOL",
+  "liq": 1263.6543,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.046710599999999936,
+  "impact_achat": 0.0010239733617813187,
+  "modele": 0.08330845390230542
+ },
+ {
+  "nom": "Rockstar / SOL",
+  "liq": 1273.9357,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04682150000000007,
+  "impact_achat": 0.011431157671372068,
+  "modele": 0.08279751795950141
+ },
+ {
+  "nom": "PUMPFUN / PUMP",
+  "liq": 2132.1812,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.05210629999999994,
+  "impact_achat": 0.0,
+  "modele": 0.057520263287191536
+ },
+ {
+  "nom": "Jesus / SOL",
+  "liq": 1283.5249,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04684200000000005,
+  "impact_achat": 0.00271211170955446,
+  "modele": 0.08232835841361551
+ },
+ {
+  "nom": "sol / SOL",
+  "liq": 389.5516,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Blep / SOL",
+  "liq": 1.6973,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.9803204,
+  "impact_achat": 0.9798789256956348,
+  "modele": 47.15368290814824
+ },
+ {
+  "nom": "GTA 6 / SOL",
+  "liq": 0.4106,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.9969595,
+  "impact_achat": 0.9155169095100436,
+  "modele": 194.8568241597662
+ },
+ {
+  "nom": "Master / HIMS",
+  "liq": 2390.1564,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.05288470000000012,
+  "impact_achat": 0.01251521146701487,
+  "modele": 0.053470613052769275
+ },
+ {
+  "nom": "REBORN / SOL",
+  "liq": 7097.2403,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "sol / SOL",
+  "liq": 326.6696,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "DOGE / SOL",
+  "liq": 1328.1047,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04705735,
+  "impact_achat": 0.022469594682448826,
+  "modele": 0.0802362148104739
+ },
+ {
+  "nom": "Bopzop / SOL",
+  "liq": 1260.4484,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.0471009,
+  "impact_achat": 1.0,
+  "modele": 0.08346947641807471
+ },
+ {
+  "nom": "goldinu / SOL",
+  "liq": 515.2057,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Dog / SPCX",
+  "liq": 2911.1631,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.03697695000000001,
+  "impact_achat": 0.0,
+  "modele": 0.04748042526370302
+ },
+ {
+  "nom": "gg / SOL",
+  "liq": 1160.7866,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "fg / SOL",
+  "liq": 8.4176,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "psyop / ACR",
+  "liq": 1231.5381,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.052962399999999965,
+  "impact_achat": 1.0,
+  "modele": 0.08495941944467654
+ },
+ {
+  "nom": "FERSPE / SOL",
+  "liq": 217.7726,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "INO / SOL",
+  "liq": 0.0,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.999843,
+  "impact_achat": 0.9993194776650497,
+  "modele": null
+ },
+ {
+  "nom": "OOPS / SOL",
+  "liq": 1284.2369,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04648769999999991,
+  "impact_achat": 0.017775259945025088,
+  "modele": 0.08229380264653663
+ },
+ {
+  "nom": "$stonk / SOL",
+  "liq": 1041.1387,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "QCI / SOL",
+  "liq": 822.3743,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "1 / SOL",
+  "liq": 1262.3059,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.044293550000000126,
+  "impact_achat": 0.0166972345405861,
+  "modele": 0.0833760802353851
+ },
+ {
+  "nom": "MAXI / SOL",
+  "liq": 0.0,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.99916835,
+  "impact_achat": 0.9998657029888067,
+  "modele": null
+ },
+ {
+  "nom": "sol / SOL",
+  "liq": 2537.9383,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "TESS / SOL",
+  "liq": 1264.5418,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04673499999999997,
+  "impact_achat": 0.019444909198953284,
+  "modele": 0.08326402179825136
+ },
+ {
+  "nom": "att / SOL",
+  "liq": 192.0489,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Quanticular / SOL",
+  "liq": 0.0,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.06507045,
+  "impact_achat": 0.0058421149940184125,
+  "modele": null
+ },
+ {
+  "nom": "gg / SOL",
+  "liq": 1250.8871,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "TOAD / SOL",
+  "liq": 26.1615,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "goldinu / SOL",
+  "liq": 599.2137,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "BetOnBlak / SOL",
+  "liq": 95.5438,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "OVER / SOL",
+  "liq": 1301.9436,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.0466806500000001,
+  "impact_achat": 0.0,
+  "modele": 0.0814465941535409
+ },
+ {
+  "nom": "SXSN / SOL",
+  "liq": 243.2853,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "SATINU / SOL",
+  "liq": 9.0262,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "HP / SOL",
+  "liq": 1284.5474,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04678859999999996,
+  "impact_achat": 0.020600853515998992,
+  "modele": 0.08227874502723684
+ },
+ {
+  "nom": "Bopzop / SOL",
+  "liq": 1262.3559,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04701400000000011,
+  "impact_achat": 1.0,
+  "modele": 0.08337357000509919
+ },
+ {
+  "nom": "$RPL / SOL",
+  "liq": 2.0153,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "DEV / SOL",
+  "liq": 27.6606,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "P=BPQ / SOL",
+  "liq": 11640.7859,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "Blep / SOL",
+  "liq": 81837.5435,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "fuku / SOL",
+  "liq": 5410.5636,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "MGOAT / SOL",
+  "liq": 0.9695,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "sol / SOL",
+  "liq": 1830.6415,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "OOPS / SOL",
+  "liq": 1287.9625,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04612010000000011,
+  "impact_achat": 0.01405848795600613,
+  "modele": 0.0821136096741947
+ },
+ {
+  "nom": "Talos / SOL",
+  "liq": 1201.788,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.058731099999999925,
+  "impact_achat": 0.03962787008205799,
+  "modele": 0.08656748111979817
+ },
+ {
+  "nom": "One / SOL",
+  "liq": 1538.3217,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "XRP.PF / SOL",
+  "liq": 0.7124,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "sol / SOL",
+  "liq": 0.8963,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "VICTIMS / SOL",
+  "liq": 1260.6935,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04660659999999994,
+  "impact_achat": 0.01229625182819634,
+  "modele": 0.08345713688537301
+ },
+ {
+  "nom": "MIKUCOIN / SOL",
+  "liq": 404.7142,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "gg / SOL",
+  "liq": 2005.8098,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "DOOYET / SOL",
+  "liq": 41.6501,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "cap / SOL",
+  "liq": 0.0,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.99062625,
+  "impact_achat": 0.9838795083015115,
+  "modele": null
+ },
+ {
+  "nom": "Israel / SOL",
+  "liq": 1997.1186,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "trev / Blep",
+  "liq": 1377.2163,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.05663719999999994,
+  "impact_achat": 0.0,
+  "modele": 0.07808818847119367
+ },
+ {
+  "nom": "BIKINISEM / SOL",
+  "liq": 1458.4653,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04670010000000002,
+  "impact_achat": 0.0,
+  "modele": 0.07485217920508633
+ },
+ {
+  "nom": "\ud83d\udcafBTC / SOL",
+  "liq": 0.0969,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.99827815,
+  "impact_achat": 0.0,
+  "modele": 825.6133952528379
+ },
+ {
+  "nom": "Quanticular / LOOKSMAX",
+  "liq": 1079.0859,
+  "route": 0,
+  "err": "400"
+ },
+ {
+  "nom": "$403 / SOL",
+  "liq": 1345.9842,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04617710000000008,
+  "impact_achat": 0.01735569820531833,
+  "modele": 0.07943606173088807
+ },
+ {
+  "nom": "Jesus / SOL",
+  "liq": 1263.2872,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.046766399999999875,
+  "impact_achat": 0.019996370602708747,
+  "modele": 0.08332685077470903
+ },
+ {
+  "nom": "CROAKED / TTWO",
+  "liq": 2436.201,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.03645005000000001,
+  "impact_achat": 0.014990349158426378,
+  "modele": 0.052838012955417055
+ },
+ {
+  "nom": "MOG / SOL",
+  "liq": 1320.4917,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.04743294999999992,
+  "impact_achat": 0.0,
+  "modele": 0.08058349325482318
+ },
+ {
+  "nom": "sol / SOL",
+  "liq": 3413.2625,
+  "route": 1,
+  "revente": 0
+ },
+ {
+  "nom": "MAXI / SOL",
+  "liq": 0.0398,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.99916865,
+  "impact_achat": 0.9998657122504713,
+  "modele": 2010.0702512562814
+ },
+ {
+  "nom": "PQC / SOL",
+  "liq": 0.0,
+  "route": 1,
+  "revente": 1,
+  "aller_retour": 0.9999512,
+  "impact_achat": 0.9978162699910801,
+  "modele": null
+ }
+]

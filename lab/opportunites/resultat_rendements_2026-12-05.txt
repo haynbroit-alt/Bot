@@ -1,0 +1,5 @@
+pools stablecoin >= 5 M$ : 361
+pools avec >= 70 jours d'historique : 219
+APY d'il y a 60 j dans [0,5[ : n=111  APY actuel médian  3.10 % (départ médian  3.30 %)  part dont l'APY a perdu >50 % : 0.14  part dont le TVL a perdu >50 % : 0.09  rendement moyen réalisé sur 60 j ≈ 0.47 %
+APY d'il y a 60 j dans [5,10[ : n= 66  APY actuel médian  6.91 % (départ médian  6.34 %)  part dont l'APY a perdu >50 % : 0.05  part dont le TVL a perdu >50 % : 0.14  rendement moyen réalisé sur 60 j ≈ 1.19 %
+APY d'il y a 60 j dans [10,15[ : n= 10  APY actuel médian 12.65 % (départ médian 12.10 %)  part dont l'APY a perdu >50 % : 0.10  part dont le TVL a perdu >50 % : 0.20  rendement moyen réalisé sur 60 j ≈ 2.05 %

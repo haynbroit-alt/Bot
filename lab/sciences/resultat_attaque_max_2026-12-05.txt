@@ -1,0 +1,4 @@
+données bfeec5e423c4c850; semaines 310; découverte 186, hors-échantillon 124
+(1) IC MAX brut hors-éch. -0.0803 (t -5.40) ; IC résiduel après retrait de la volatilité +0.0266 (t +2.03) ; découverte résiduel +0.0135
+(2) achat comptant, panier 20 % au plus petit MAX30, net de coûts : rend. hebdo moyen hors-éch. panier -0.34 % vs univers -0.38 % ; différence +0.036 %/sem (t par blocs +0.14) ; découverte -0.844 %/sem
+    annualisé : panier -18 %, univers -20 %

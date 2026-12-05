@@ -1,0 +1,6 @@
+bande de liquidité | n pools | sans route d'achat | achat OK mais SANS route de revente | aller-retour réel médian / P90 (ventes possibles) | modèle (médian)
+     0-1000    |  55 |  1 | 42 (76%) | +0.999 / +1.000 | 1417.842
+  1000-5000    |  85 |  2 | 19 (22%) | +0.047 / +0.052 | 0.083
+  5000-15000   |   4 |  0 |  3 (75%) | +0.023 / +0.023 | 0.027
+ 15000-50000   |   3 |  0 |  0 (0%) | +0.030 / +0.030 | 0.024
+ 50000-1000000000000|   3 |  0 |  1 (33%) | +0.031 / +0.006 | 0.021

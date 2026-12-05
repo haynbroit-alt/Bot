@@ -1,0 +1,4 @@
+données bfeec5e423c4c850; 121 actifs; 3398 jours
+H1 résistance sur nombre rond (rejet -> baisse attendue): n ronds découverte 1511 / hors-éch. 2819 (placebo 6604 / 11481) ; lendemain rond -0.194 % vs placebo -0.015 % ; effet (signe attendu) découverte -0.085 %, hors-éch. +0.178 %, p 0.0355 -> —
+H2 support sur nombre rond (rebond -> hausse attendue): n ronds découverte 1839 / hors-éch. 3323 (placebo 7442 / 13351) ; lendemain rond -0.035 % vs placebo -0.052 % ; effet (signe attendu) découverte +0.162 %, hors-éch. +0.017 %, p 0.4258 -> —
+H3 ancrage plus haut 365 j : IC découverte +0.0295, hors-éch. +0.0690 (t +2.75, p 0.0030) -> SURVIT ; achat 20 % plus proches, net : excès +0.576 %/sem (t +1.47, p 0.0710), découverte +0.669 %/sem
