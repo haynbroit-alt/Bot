@@ -1,0 +1,8 @@
+{
+ "nom": "ancrage_plus_haut_365j",
+ "regle": "chaque lundi, acheter au comptant, équipondéré, les 20 % d'actifs liquides (médiane vol 30 j >= 1 M$) les plus proches de leur plus haut 365 j (clôture/max 365 j), détenir 7 jours, coût 0,25 %/rotation, comparer à l'univers équipondéré",
+ "test": "IC de rang hebdo > 0 et excès net > 0, évalués UNIQUEMENT sur semaines après gel_ts, seuil 0,05",
+ "evaluer_apres_semaines": 26,
+ "gel_ts": 1796498885,
+ "hash": "05f9c319ddb8c8aa"
+}
