@@ -11,9 +11,9 @@ def quote(a, b, amt):
         try: return json.load(urllib.request.urlopen(urllib.request.Request(Q.format(a, b, amt), headers={"User-Agent": "x"}), timeout=20))
         except urllib.error.HTTPError as e:
             if e.code == 429: time.sleep(15); continue
-            return {"erreur": e.code}
+            return {"erreur": e.code} if e.code in (400, 404) else {"transitoire": e.code}     # 400/404 = pas de route confirmé ; le reste = panne, à réessayer
         except Exception: time.sleep(2)
-    return {"erreur": "x"}
+    return {"transitoire": "x"}
 def lire(): return [json.loads(x) for x in open(LEDGER)] if os.path.exists(LEDGER) else []
 def ecrire(e): open(LEDGER, "a").write(json.dumps(e) + "\n")
 def candidats(c, deja):
@@ -31,12 +31,14 @@ def run(n_cible, cohorte="temoin"):
             for pool, tok, nom, liq, age in candidats(c, deja):
                 if len(deja) >= n_cible: break
                 q = quote(USDC, tok, int(MISE * 1e6)); time.sleep(1.2)
+                if "transitoire" in q: continue       # panne : on réessaiera, ce n'est PAS « non négociable »
                 if "outAmount" not in q: ecrire(dict(type="ouverture", cohorte=cohorte, pool=pool, token=tok, nom=nom, ts=time.time(), liq=liq, echec_route=1)); ecrire(dict(type="cloture", pool=pool, ts=time.time(), net=None, raison="pas de route d'achat (non négociable)")); deja.add(pool); continue
                 e = dict(type="ouverture", cohorte=cohorte, pool=pool, token=tok, nom=nom, ts=time.time(), liq=liq, jetons=int(q["outAmount"]), impact_achat=float(q.get("priceImpactPct") or 0), echec_route=0)
                 ecrire(e); ouverts[pool] = e; deja.add(pool)
         for pool, e in list(ouverts.items()):
             age = (time.time() - e["ts"]) / 60; forcer = age >= HOLD_MIN
             q = quote(e["token"], USDC, e["jetons"]); time.sleep(1.2)
+            if "transitoire" in q: continue
             if "outAmount" not in q:
                 if forcer: ecrire(dict(type="cloture", pool=pool, ts=time.time(), net=-1.0, raison="jetons piégés (pas de route de revente à 60 min)")); del ouverts[pool]
                 continue

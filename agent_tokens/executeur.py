@@ -10,8 +10,12 @@ def portes():
     if v.get("verdict") != "PASS": return False, f"verdict scientifique = {v.get('verdict')} ({'; '.join(v.get('echecs', []))})"
     try: a = json.load(open(os.path.join(ICI, "autorisation_humaine.json")))
     except Exception: return False, "pas d'autorisation humaine écrite"
+    import datetime
     for k in ("montant_max_usd", "perte_max_jour_usd", "hash_regle", "date"):
         if k not in a: return False, f"autorisation incomplète : {k}"
+    if a["hash_regle"] != v.get("hash_regle"): return False, "l'autorisation ne porte pas sur la règle validée (hash différent)"
+    if (datetime.date.today() - datetime.date.fromisoformat(a["date"])).days > 7: return False, "autorisation expirée (> 7 jours)"
+    if not (0 < a["montant_max_usd"] <= 100 and 0 < a["perte_max_jour_usd"] <= 20): return False, "bornes dures dépassées (montant ≤ 100 $, perte/jour ≤ 20 $)"
     return True, "portes franchies — mais le mode réel n'est PAS implémenté (aucune clé, aucun portefeuille)"
 if __name__ == "__main__":
     ok, msg = portes(); print("EXÉCUTION RÉELLE REFUSÉE :", msg) if not ok else print(msg); sys.exit(0 if ok else 1)
