@@ -1,0 +1,15 @@
+pools avec transactions : 84 ; portefeuilles distincts : 2766 ; gel : oui
+
+EXPLORATOIRE (avant gel) : 21 pools
+  HB1 -> surv: n=0 : INCONNU (< 100 ou sans variation)
+  HB2 -> surv: n=0 : INCONNU (< 100 ou sans variation)
+  HB3 -> ret: n=0 : INCONNU (< 100 ou sans variation)
+  HB4 -> ret: n=0 : INCONNU (< 100 ou sans variation)
+  HB5 -> ret: n=0 : INCONNU (< 100 ou sans variation)
+
+CONFIRMATOIRE (après gel) : 63 pools
+  HB1 -> surv: n=8 : INCONNU (< 100 ou sans variation)
+  HB2 -> surv: n=8 : INCONNU (< 100 ou sans variation)
+  HB3 -> ret: n=5 : INCONNU (< 100 ou sans variation)
+  HB4 -> ret: n=5 : INCONNU (< 100 ou sans variation)
+  HB5 -> ret: n=5 : INCONNU (< 100 ou sans variation)

@@ -1,0 +1,15 @@
+pools avec transactions : 84 ; paires meneur-suiveur vues : 116847 ; gel : oui
+
+EXPLORATOIRE (avant gel) : 49 pools
+  K1: n=5 : INCONNU (< 100 ou sans variation)
+  K2: n=5 : INCONNU (< 100 ou sans variation)
+  K3: n=5 : INCONNU (< 100 ou sans variation)
+  K4: n=4 : INCONNU (< 100 ou sans variation)
+  K5: n=5 : INCONNU (< 100 ou sans variation)
+
+CONFIRMATOIRE (après gel) : 35 pools
+  K1: n=0 : INCONNU (< 100 ou sans variation)
+  K2: n=0 : INCONNU (< 100 ou sans variation)
+  K3: n=0 : INCONNU (< 100 ou sans variation)
+  K4: n=0 : INCONNU (< 100 ou sans variation)
+  K5: n=0 : INCONNU (< 100 ou sans variation)
